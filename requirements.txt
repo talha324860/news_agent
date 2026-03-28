@@ -1,0 +1,20 @@
+# Telegram Bot
+python-telegram-bot[job-queue]==21.*
+
+# Google Gemini LLM
+langchain-google-genai>=4.0.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# Veri Kaynakları
+apify-client>=1.7.0
+gnews>=0.3.0
+yfinance>=0.2.40
+fredapi>=0.5.0
+
+# Veritabanı
+aiosqlite>=0.20.0
+
+# Yardımcı
+python-dotenv>=1.0.0
+pytz>=2024.1
